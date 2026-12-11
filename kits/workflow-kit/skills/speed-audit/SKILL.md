@@ -7,7 +7,7 @@ description: Find and fix what makes a web app slow, before shipping or when it 
 
 Twenty common causes cover most slow apps. Checking them in parallel is fast; fixing them all at once is not, because when one of twenty changes breaks something nobody knows which. So: audit wide, fix narrow, measure every batch.
 
-> **Kit path.** `<kit>` is `${CLAUDE_PLUGIN_ROOT}` in plugin mode or `.claude/workflow-kit` when installed by copy.
+> **Kit path.** `<kit>` is `.claude/workflow-kit`.
 
 ## 1. Read the project first
 

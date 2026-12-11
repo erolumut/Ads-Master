@@ -7,7 +7,7 @@ description: Pre-launch go or no-go for any product, site or app. Use before a p
 
 "Make no mistakes" cannot be checked. A list where every item carries proof can. This skill turns the classic pre-launch list into a gate: each item is PASS with evidence another person can re-check, NA with a reason, or it blocks the launch. The model proposes, a human decides GO.
 
-> **Kit path.** `<kit>` is `${CLAUDE_PLUGIN_ROOT}` in plugin mode or `.claude/workflow-kit` when installed by copy. Scripts exit 0 pass, 1 fail, 2 could not run; 2 is never a pass.
+> **Kit path.** `<kit>` is `.claude/workflow-kit`. Scripts exit 0 pass, 1 fail, 2 could not run; 2 is never a pass.
 
 ## Procedure
 

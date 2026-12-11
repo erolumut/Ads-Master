@@ -5,7 +5,7 @@ description: Protocol for running several Claude Code sessions on one repository
 
 # Parallel sessions
 
-> **Kit path.** `<kit>` below is `${CLAUDE_PLUGIN_ROOT}` when the kit runs as a plugin, or `.claude/workflow-kit` when it was installed by copy. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
+> **Kit path.** `<kit>` below is `.claude/workflow-kit`. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
 
 
 Two sessions on one tree collide in quiet ways: one stages the other's files, one stashes the other's work-in-progress, two take the same migration or decision number, one commits on the wrong branch. Detection (`ps`, branch lists) is not enough. Sessions must **talk** through a shared ledger and, when they must not share a tree, **isolate**.

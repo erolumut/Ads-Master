@@ -23,4 +23,4 @@
 Run every entry in `<docs/review/REGRESSIONS.md>`; one line each.
 
 ## Devil's advocate
-At least three candidate defects, each confirmed or justified in writing.
+What you hunted for beyond the checklist, and each candidate defect found, confirmed or justified in writing.

@@ -5,7 +5,7 @@ description: Architecture and process decision log (ADR) conventions. Use when a
 
 # Decision log
 
-> **Kit path.** `<kit>` below is `${CLAUDE_PLUGIN_ROOT}` when the kit runs as a plugin, or `.claude/workflow-kit` when it was installed by copy. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
+> **Kit path.** `<kit>` below is `.claude/workflow-kit`. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
 
 
 One file holds the project's decisions: `DECISIONS.md` (or `LEARNINGS.md` if the project already uses it; set `decisions.files` in `workflow-kit.json`). It is the answer to "why is it like this?" and the place a session checks before changing direction.

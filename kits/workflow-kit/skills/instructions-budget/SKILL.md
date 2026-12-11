@@ -5,7 +5,7 @@ description: Keep CLAUDE.md lean and instructions effective. Use when CLAUDE.md 
 
 # Instructions budget
 
-> **Kit path.** `<kit>` below is `${CLAUDE_PLUGIN_ROOT}` when the kit runs as a plugin, or `.claude/workflow-kit` when it was installed by copy. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
+> **Kit path.** `<kit>` below is `.claude/workflow-kit`. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
 
 
 Every line of CLAUDE.md loads into every session and every subagent. Long files cost context and reduce adherence. The docs recommend under 200 lines per CLAUDE.md; Claude Code warns at startup when a file, or the combined set, runs long.

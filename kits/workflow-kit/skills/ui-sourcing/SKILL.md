@@ -7,7 +7,7 @@ description: Decide where UI comes from before it lands. Use when adding a UI li
 
 Free components are one command away, which is why they spread: a shared demo becomes code you now own, run and answer for. This skill makes three things explicit before anything lands: whether the project should take outside UI at all for this need, whether this source is safe and licensed, and how the piece becomes yours (your tokens, your motion, your accessibility bar).
 
-> **Kit path.** `<kit>` is `${CLAUDE_PLUGIN_ROOT}` in plugin mode or `.claude/workflow-kit` when installed by copy. Scripts exit 0 pass, 1 fail, 2 could not run; 2 is never a pass.
+> **Kit path.** `<kit>` is `.claude/workflow-kit`. Scripts exit 0 pass, 1 fail, 2 could not run; 2 is never a pass.
 
 ## Procedure
 

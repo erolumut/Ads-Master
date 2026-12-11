@@ -5,12 +5,10 @@ description: Routing policy for models and subagents. Use before spawning any su
 
 # Model routing
 
-> **Kit path.** `<kit>` below is `${CLAUDE_PLUGIN_ROOT}` when the kit runs as a plugin, or `.claude/workflow-kit` when it was installed by copy. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
+> **Kit path.** `<kit>` below is `.claude/workflow-kit`. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
 
 
-The main session is the conductor. It plans, decides, synthesizes, writes decisions and reports, integrates and ships. Workers do bounded pieces and return evidence. This skill says who does what, on which model, and when their output counts.
-
-The kit's agents are namespaced when installed as a plugin (`workflow-kit:scout`); when copied into `.claude/agents/` they keep the bare name.
+The main session is the conductor. It plans, decides, synthesizes, writes decisions and reports, integrates and ships. Workers do bounded pieces and return evidence. This skill says who does what, on which model, and when their output counts. Where the project's CLAUDE.md gives another model the lead (direction first, audit after), CLAUDE.md wins.
 
 ## 1. Aliases only
 
@@ -33,9 +31,9 @@ Fill the "Project specifics" column once in your CLAUDE.md snippet; keep the res
 | Locating code, files, call sites | `scout` | `haiku` | |
 | Facts from CI, test, build and deploy logs | `log-triage` | `haiku` | |
 | Facts and numbers from CSV exports, API dumps, analytics exports | `data-extractor` | `haiku` | |
-| Second opinion at critical points | `fable-advisor` | `fable` | <your critical points> |
+| Direction first and audit after, at critical points | `fable-advisor` | `fable` | <your critical points> |
 
-Critical points for `fable-advisor`: direction before signature or hard-to-reverse work and a polish pass after; alternatives before they go to the human; a decision that supersedes a locked rule; a change to a contract others keep reading (shared schema, public API, protocol version); a problem the main session failed twice. One consult at a time, never fanned out.
+Critical points for `fable-advisor`: the direction, design ideas and approach before signature or hard-to-reverse work, and an audit after; alternatives before they go to the human; a decision that supersedes a locked rule; a change to a contract others keep reading (shared schema, public API, protocol version); a problem the main session failed twice. One consult at a time, never fanned out.
 
 ## 3. When cheap output counts
 
@@ -81,7 +79,7 @@ Silent substitution happens: a missing alias, a stale pin, a parameter that over
 
 ## 8. Advisor tool
 
-- `advisorModel` in `.claude/settings.json` (for example `"fable"`) turns on the advisor tool: the main model may consult a stronger model, with the whole conversation, before committing to an approach, when a failure repeats, and before calling work done. Ask for it at those three moments.
+- `advisorModel` in `.claude/settings.json` (for example `"fable"`) turns on the advisor tool: the main model consults the advisor model with the whole conversation, for direction before committing to an approach, when a failure repeats, and for an audit before calling work done. Ask for it at those three moments.
 - It does not replace `fable-advisor`, which takes a focused brief and artifacts.
 - The advisor must be at least as capable as the main model. Fable as advisor may need a one-time usage-credits consent (`/model fable`); without it, requests go without the advisor.
 

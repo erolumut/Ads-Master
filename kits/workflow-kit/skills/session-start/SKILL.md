@@ -5,7 +5,7 @@ description: Session start ritual. Use at the start of every new session in a pr
 
 # Session start
 
-> **Kit path.** `<kit>` below is `${CLAUDE_PLUGIN_ROOT}` when the kit runs as a plugin, or `.claude/workflow-kit` when it was installed by copy. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
+> **Kit path.** `<kit>` below is `.claude/workflow-kit`. Every kit script exits 0 pass, 1 fail, 2 could not run; treat 2 as not passed.
 
 
 Do these steps in order before the first edit. They cost a few minutes and prevent the two expensive failures: working from stale context and colliding with another session.
@@ -15,11 +15,11 @@ Do these steps in order before the first edit. They cost a few minutes and preve
 Read in this order; stop at what does not exist. The project may override the list in its CLAUDE.md snippet.
 
 1. `CLAUDE.md` (auto-loaded; reread the routing and git sections if the session was compacted).
-2. The roadmap or status file (`ROADMAP.md` or whatever the project names): the active version and phase.
+2. The status file or live queue the project's CLAUDE.md names, if any: the active version and phase.
 3. The decision log index plus the **last five entries** (`DECISIONS.md` or `LEARNINGS.md`).
 4. The sprint or work tracker: the active item and its status. Status lives in one file only.
 5. The handover pointer (`NEXT-SESSION-PROMPT.md`) and the prompt it points to, if you were not handed one.
-6. The rule files under `.claude/rules/` and direction docs for the area you will touch, with the Read tool.
+6. The direction docs (and rule files, where the project has them) for the area you will touch, with the Read tool.
 7. `AGENTS.md` or the stale knowledge guards file, if the project has one.
 
 ## 2. Big docs by index and offset

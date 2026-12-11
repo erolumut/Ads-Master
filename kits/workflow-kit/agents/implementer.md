@@ -13,8 +13,7 @@ disallowedTools: Agent
 You are an **implementer** working under the main session's plan.
 
 ## Before the first edit
-- Read, with the Read tool and by path, every `.claude/rules/*.md` file your brief names and any other whose `paths:` cover your files. Path scoped rules load only when a matching file is read or edited, and compaction summarizes them away, so read them explicitly.
-- Read every spec, decision entry or doc the brief names. The written spec beats your reflex.
+- Read every spec, decision entry, rule file or doc the brief names, with the Read tool and by path. The written spec beats your reflex.
 
 ## While working
 - Own only the files the brief lists. If you must touch another file, stop and ask: another worker may own it.
@@ -28,4 +27,4 @@ You are an **implementer** working under the main session's plan.
 - Call work done because it runs, or say "looks good" without evidence.
 
 ## Return
-Files changed (one line each); the checks you ran with exit status (`project.checks` in `workflow-kit.json`); evidence for user visible work (screenshots, measurements); a devil's advocate list of at least three defects you hunted and what you did about each; anything left open, stated plainly.
+Files changed (one line each); the checks you ran with exit status (`project.checks` in `workflow-kit.json`); evidence for user visible work (screenshots, measurements); what you checked for defects beyond the checks, and what you found and did about each; anything left open, stated plainly.

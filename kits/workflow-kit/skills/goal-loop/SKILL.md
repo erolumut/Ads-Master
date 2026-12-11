@@ -7,7 +7,7 @@ description: Run a long, unattended, metric driven improvement loop safely. Use 
 
 A long run needs three things written down: the goal, how it is measured, and how hard to try. This skill adds what a bare template misses: the measurement's own noise, the project's full gate on every kept change, a spending stop, and the project's git rules. The number is the target; the product is still the product.
 
-> **Kit path.** `<kit>` is `${CLAUDE_PLUGIN_ROOT}` in plugin mode or `.claude/workflow-kit` when installed by copy. `goal_loop.py` exits 0 keep or goal met, 1 revert, 2 could not run, 3 stop the loop.
+> **Kit path.** `<kit>` is `.claude/workflow-kit`. `goal_loop.py` exits 0 keep or goal met, 1 revert, 2 could not run, 3 stop the loop.
 
 ## Before the loop (with the human, once)
 
